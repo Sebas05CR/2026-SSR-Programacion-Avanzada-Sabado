@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>_2026_SSR_Programacion_Avanzada_Sabado</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="CalculadorLogistico.Tests\**" />
+    <EmbeddedResource Remove="CalculadorLogistico.Tests\**" />
+    <None Remove="CalculadorLogistico.Tests\**" />
+  </ItemGroup>
+
+</Project>
